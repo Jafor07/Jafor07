@@ -1,265 +1,123 @@
 <div align="center">
 
-<img width="100%" alt="Abu Jafor — GitHub Profile Banner" src="https://github.com/user-attachments/assets/442d7e6e-150c-4cd0-a48a-cfb56fc4f1c5" />
+<img width="100%" alt="Abu Jafor, Frontend Developer" src="https://github.com/user-attachments/assets/442d7e6e-150c-4cd0-a48a-cfb56fc4f1c5" />
 
-<br/>
+# Hi, I'm Abu Jafor 👋
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Building+production+features+with+React+%26+Next.js;Exploring+Computer+Vision+%26+Applied+ML;Shipping+ideas+into+real+products;Open+to+Frontend+%26+Full-Stack+Opportunities" alt="Typing SVG" />
-</a>
+**Junior Frontend Developer · React, Next.js, TypeScript**
 
-<br/>
+[![Typing animation](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Building+web+apps+with+React+%26+Next.js;Adding+AI+features+to+real+projects;Exploring+Computer+Vision+%26+Applied+ML;Open+to+Frontend+%26+Full-Stack+Opportunities)](https://git.io/typing-svg)
 
-📍 Cumilla, Bangladesh &nbsp;·&nbsp; ✉️ [jafor.cse07@gmail.com](mailto:jafor.cse07@gmail.com)
+📍 Cumilla, Bangladesh · Open to frontend and full-stack roles
 
-<br/>
-
-<a href="https://www.linkedin.com/in/abu-jafor-02b629244/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://www.facebook.com/blackChips28">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-</a>
-<a href="https://www.instagram.com/jafor752/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="mailto:jafor.cse07@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Jafor07&label=Profile%20Views&color=7aa2f7&style=flat-square)
-![Open to Work](https://img.shields.io/badge/Open%20to-Frontend%20%26%20Full--Stack%20Roles-2ea44f?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-jafor07/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jafor.cse07@gmail.com)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
-Hey there! I'm **Abu Jafor**, a Computer Science and Engineering graduate from **Bangladesh Army International University of Science and Technology (BAIUST)**.
+I'm a Computer Science and Engineering graduate from **Bangladesh Army International University of Science and Technology (BAIUST)**. I build web apps with React and Next.js, backed by Express, MongoDB and Supabase.
 
-I'm interested in building useful web applications with **React, Next.js, TypeScript, and modern web technologies**. My experience includes developing frontend features, working with APIs, integrating authentication, connecting applications to databases, and deploying web projects.
-
-I've also worked on **AgriBot**, an academic computer vision project focused on rice disease detection using YOLO-based object detection and remedy recommendations for farmers.
-
-I enjoy learning by building real projects, improving my software engineering fundamentals, and turning ideas into functional products.
-
-- 💻 **Focus:** Frontend and full-stack web development
-- ⚛️ **Core technologies:** React, Next.js, JavaScript, TypeScript
-- 🗄️ **Backend and database:** Supabase, PostgreSQL, MongoDB
-- 🤖 **Additional interest:** Computer vision and applied machine learning
-- 🚀 **Deployment:** Vercel and Netlify
-- 🎯 **Career goal:** Junior Frontend Developer / Junior Software Engineer
+- 💼 Former Frontend Developer Intern at **InitZone**
+- 🤖 Recently built a Gemini-powered assistant into a blood donation platform
+- 🌾 Built **AgriBot**, a YOLO-based rice disease detector (research paper under review)
+- 🌱 Currently strengthening JavaScript, TypeScript and React fundamentals
 
 ---
 
-## 🔭 What I'm Working On
+## 🛠️ Tech Stack
 
-- 🛍️ Improving **Aroma Avenue**, a full-stack perfume e-commerce platform.
-- 🛒 Developing **Bazar Dor**, a Bangla grocery price-tracking application.
-- 🌾 Exploring computer vision through **AgriBot**, a rice disease detection project.
-- ⚛️ Strengthening my React, Next.js, TypeScript, and JavaScript fundamentals.
-- 🧩 Improving component design, application architecture, and API integration.
-- 🧑‍💻 Practicing problem-solving and preparing for software engineering interviews.
-
----
-
-## 🧰 Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,php,c,cpp" alt="Programming languages" />
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs" alt="Frontend technologies" />
-</p>
-
-### Backend & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,postgres,mysql,mongodb,supabase" alt="Backend and database technologies" />
-</p>
-
-### Computer Vision & Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,opencv" alt="Computer vision technologies" />
-  <img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge&logo=yolo&logoColor=white" height="28" alt="YOLO" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" height="28" alt="Google Colab" />
-</p>
-
-### Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,postman" alt="Development tools" />
-</p>
+| Area | Tools |
+| --- | --- |
+| **Frontend** | JavaScript, TypeScript, React, Next.js, Tailwind CSS, daisyUI |
+| **Backend** | Node.js, Express, REST APIs |
+| **Database and Auth** | MongoDB, Supabase, PostgreSQL, Better Auth, JWT |
+| **AI and ML** | Gemini API, Python, YOLO, OpenCV |
+| **Tools** | Git, GitHub, Vercel, Netlify, Postman |
+| **Also worked with** | Django, Flask, PHP, MySQL, C, C++ |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🛍️ Aroma Avenue — Full-Stack E-Commerce Platform
+### 🩸 RoktoSetu: Blood Donation Platform
 
-A full-stack perfume e-commerce application built with Next.js, TypeScript, and Supabase. The platform includes a customer shopping experience, administrative tools, order management, and manual mobile-wallet payment verification.
+Connects blood donors with people who need blood.
 
-**Key Features**
+- Separate dashboards and permissions for donors, volunteers and admins
+- Donor search by blood group, district and upazila
+- Gemini-powered blood donation assistant
+- Stripe Checkout funding (test mode)
+- Express API with JWT verification and automated tests
 
-- 🛒 Product catalog and shopping experience
-- 🔐 Authentication and database access controls
-- 📦 Order management and inventory handling
-- 💳 Manual mobile-wallet payment verification
-- 🧾 Transaction ID validation and duplicate prevention
-- 🎟️ Coupon management
-- 🛠️ Administrative product, order, payment, and content management
+`Next.js` `Express` `MongoDB` `Better Auth` `Stripe` `Gemini API`
 
-**Tech Stack**
+**[Live Demo](https://red-hope-client-mu.vercel.app/)** · **[Client Code](https://github.com/Jafor07/red-hope-client)** · **[Server Code](https://github.com/Jafor07/red-hope-server)**
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+### 🎬 StudioSpace: Creative Studio Booking Marketplace
 
-🔗 **[Live Demo](https://aromaavenue-bc28.vercel.app/)** · **[Source Code](https://github.com/Jafor07/Aroma-avenue)**
+Owners list studios, and creators book them by the hour.
 
----
+- Studio listings with search, filters and sorting
+- Booking requests with a host dashboard to confirm or decline them
+- Double-booking prevention using overlap checks and MongoDB transactions
+- Email and Google login, reviews, wishlist and PDF invoices
 
-### 2. 🛒 বাজার দর (Bazar Dor) — Bangla Grocery Price Tracker
+`Next.js` `Express` `MongoDB` `Better Auth` `daisyUI`
 
-A Bangla-language grocery price-tracking web application designed to help users explore everyday grocery products, compare market prices, and understand price variations.
+**[Live Demo](https://studiospace-client-sand-seven.vercel.app/)** · **[Client Code](https://github.com/Jafor07/studiospace-client)** · **[Server Code](https://github.com/Jafor07/studiospace-server)**
 
-**Key Features**
+### 🛍️ Aroma Avenue: Perfume E-Commerce (Client Project)
 
-- 🏠 Organized grocery product discovery
-- 🛍️ Category-based browsing and sorting
-- 📊 Product price statistics
-- 📈 Price movement ticker
-- 🗓️ Historical price views
-- 🔐 Email and social authentication
-- 👤 Protected routes and user profile management
-- 🇧🇩 Bengali-friendly price presentation
+A full-stack online store built for a perfume business.
 
-**Tech Stack**
+- Product catalog, orders and inventory handling
+- Manual mobile-wallet payment verification with duplicate transaction ID checks
+- Coupons and an admin panel for products, orders, payments and content
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Better_Auth-333333?style=flat-square" alt="Better Auth" />
-</p>
+`Next.js` `TypeScript` `Supabase` `PostgreSQL`
 
-🔗 **[Live Demo](https://bazar-dor-theta-ebon.vercel.app/)** · **[Source Code](https://github.com/Jafor07/bazar-dor)**
+**[Live Demo](https://aromaavenue-bc28.vercel.app/)** · Source code is private
+
+### 🌾 AgriBot: Rice Disease Detector
+
+Detects rice leaf diseases from a photo and suggests remedies.
+
+- YOLO-based detection with an image upload and camera snapshot
+- Remedy advisor built into a Streamlit web app
+- Companion [annotation tool](https://github.com/Jafor07/Dataset-Preparation-Tool) for preparing YOLO datasets
+
+`Python` `YOLO` `OpenCV` `Streamlit`
+
+**[Source Code](https://github.com/Jafor07/Agribot)**
 
 ---
 
-### 3. 🌾 AgriBot — Rice Disease Detection & Remedy Recommendation
+## 📂 More Projects
 
-An academic computer vision project focused on detecting rice leaf diseases using YOLO-based object detection and providing relevant remedy recommendations.
+| Project | What it does | Links |
+| --- | --- | --- |
+| **বাজার দর (BazarDor)** | Bangla grocery price tracker with market-wise prices and history | [Live](https://bazar-dor-theta-ebon.vercel.app/) · [Code](https://github.com/Jafor07/bazar-dor) |
+| **Weather Dashboard** | City forecasts, temperature trends and country profiles | [Live](https://weather-dashboard-sable-two.vercel.app/) · [Code](https://github.com/Jafor07/weather-dashboard) |
+| **Multi Sheba** | Bangla service ordering with order tracking and an admin page | [Live](https://multisheba.netlify.app/) · [Code](https://github.com/Jafor07/multi-sheba) |
+| **Heaven Furniture Mart** | Landing page for a bespoke furniture brand (RACDOX Hackathon) | [Code](https://github.com/Jafor07/heaven-furniture-mart) |
+| **FitLog** | Workout library and daily planner | [Live](https://fit-log-bc28.vercel.app/) · [Code](https://github.com/Jafor07/Fit-log) |
 
-The project explores the application of deep learning to agricultural problems affecting farmers in Bangladesh.
-
-**Key Highlights**
-
-- 🌱 Rice leaf disease detection
-- 🧠 YOLO-based object detection
-- 🖼️ Dataset preparation and augmentation
-- 📊 Model training and performance evaluation
-- 🌾 Agricultural problem-solving through computer vision
-
-**Tech Stack**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/YOLO-111111?style=flat-square" alt="YOLO" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" alt="Google Colab" />
-</p>
-
-🔗 **[GitHub Profile](https://github.com/Jafor07)** · Research paper under review
+**In progress:** [JARVIS OS](https://github.com/Jafor07/jarvis-os), a personal command center for tasks and notes, built with Next.js.
 
 ---
 
-### 4. 🏋️ FitLog — Fitness Tracking Web Application
+## 💼 Experience
 
-A fitness-focused web application built to provide an organized interface for fitness-related information and workout tracking.
-
-**Key Highlights**
-
-- 💪 Fitness-focused user interface
-- 📱 Responsive layouts
-- 🧩 Reusable UI components
-- ⚡ Modern frontend development workflow
-
-**Tech Stack**
-
-<p>
-  <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-🔗 **[Live Demo](https://fit-log-bc28.vercel.app/)** · **[Source Code](https://github.com/Jafor07/Fit-log)**
-
----
-
-### 5. 🧑‍💻 DevStack — Developer Resource Platform
-
-A frontend project focused on organizing developer resources in an accessible, component-based web interface.
-
-**Key Highlights**
-
-- 🧰 Organized developer resources
-- 🧭 Straightforward navigation
-- 📱 Responsive user interface
-- ⚛️ Component-based React development
-
-**Tech Stack**
-
-<p>
-  <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-🔗 **[Live Demo](https://ph-a05-dev-stack.vercel.app/)** · **[Source Code](https://github.com/ProgrammingHero1/B14-A05-DevStack)**
-
----
-
-### 6. 🌐 Multi Sheba — Bangla Digital Service Platform
-
-A Bangla-oriented service platform that brings digital service information and everyday service offerings together through a web interface.
-
-**Key Highlights**
-
-- 🌐 Digital service-oriented web platform
-- 🇧🇩 Bangla-friendly user experience
-- 📱 Responsive interface
-
-🔗 **[Live Demo](https://multisheba.netlify.app/)**
-
----
-
-## 💼 Professional Experience
-
-### Frontend Developer Intern — InitZone
-
+### Frontend Developer Intern, InitZone
 **June 2026 – September 2026**
 
-- Contributed to frontend development tasks on a team project.
-- Worked with Git and GitHub branches and pull requests.
-- Implemented assigned UI sections and responsive components.
-- Collaborated with team members through a remote development workflow.
+- Implemented assigned UI sections and responsive components on a team project
+- Used Git and GitHub branches and pull requests
+- Collaborated with team members in a remote workflow
 
 ---
 
@@ -267,58 +125,36 @@ A Bangla-oriented service platform that brings digital service information and e
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jafor07&show_icons=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Jafor07&show_icons=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://streak-stats.demolab.com/?user=Jafor07&theme=tokyonight" alt="GitHub contribution streak" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Jafor07&theme=tokyonight" alt="GitHub contribution streak" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jafor07&layout=compact&theme=tokyonight" alt="Most used languages" />
 
-<br/><br/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Jafor07&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jafor07&layout=compact&theme=tokyonight" alt="Most used programming languages" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jafor07&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
 
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Jafor07&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub trophies" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jafor07&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+![Profile views](https://komarev.com/ghpvc/?username=Jafor07&label=Profile%20Views&color=7aa2f7&style=flat-square)
 
 </div>
-
----
 
 ## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Jafor07/Jafor07/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jafor07/Jafor07/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/Jafor07/Jafor07/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+</picture>
 
 </div>
 
-> **Note:** The contribution snake requires a GitHub Actions workflow to generate and publish the SVG to the `output` branch.
-
 ---
-
-## 🤝 Let's Connect
-
-I'm interested in opportunities where I can contribute to real products, strengthen my engineering skills, and collaborate with experienced developers.
-
-If you're working on an interesting web application or have a suitable junior frontend or software engineering opportunity, feel free to connect.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/abu-jafor-02b629244/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-</a>
+**Have a junior frontend or full-stack opening?** [Email me](mailto:jafor.cse07@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/abu-jafor07/).
 
-<a href="mailto:jafor.cse07@gmail.com">
-  <img src="https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" />
-</a>
-
-<br/><br/>
-
-⭐ **Building useful products, learning by shipping, and improving one commit at a time.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=120&section=footer" width="100%" alt="Decorative footer banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=120&section=footer" alt="" />
 
 </div>
